@@ -1,9 +1,9 @@
 class SnaphavenServer < Formula
   desc "Self-hosted, mTLS-secured local Wi-Fi photo and video backup server"
   homepage "https://snaphaven.app"
-  url "https://github.com/jonricha/snaphaven-server/releases/download/v1.1.17/SnapHavenServer-macOS.tar.gz"
-  version "1.1.17"
-  sha256 "b00409d896a0cb5857703462e9fe25a7d3ce384608ccdc21df829666dee885f5"
+  url "https://github.com/jonricha/snaphaven-server/releases/download/v1.1.19/SnapHavenServer-macOS.tar.gz"
+  version "1.1.19"
+  sha256 "80f6bd0053cfeabb78588cf96283df81d7d23ab2f375b366ae358475557cd15a"
   license "MIT"
 
   depends_on :macos
