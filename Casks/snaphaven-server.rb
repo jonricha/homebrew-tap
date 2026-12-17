@@ -1,6 +1,6 @@
 cask "snaphaven-server" do
-  version "1.1.19"
-  sha256 "80f6bd0053cfeabb78588cf96283df81d7d23ab2f375b366ae358475557cd15a"
+  version "1.1.20"
+  sha256 "216c8644d7bb8f3d4cbc453b5977169db903e93ef855bd38eccaf0ca3989f1f5"
 
   url "https://github.com/jonricha/snaphaven-server/releases/download/v#{version}/SnapHavenServer-macOS.tar.gz",
       verified: "github.com/jonricha/snaphaven-server/"
